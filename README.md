@@ -32,7 +32,7 @@ npm install
 npm run dev
 ```
 
-Every push to `main` builds the app and publishes it with GitHub Pages. If you rename the repository, change `base` in `vite.config.ts` to match.
+GitHub Pages serves the site from the `gh-pages` branch, which holds the built files. Pushing to `main` does not publish. If you rename the repository, change `base` in `vite.config.ts` to match.
 
 ## License
 
