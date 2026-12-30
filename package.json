@@ -1,0 +1,22 @@
+{
+  "name": "db-scratchpad",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Two-column dB and linear calculator with units",
+  "license": "MIT",
+  "author": "Matthias Page",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "mathjs": "^15.3.0"
+  },
+  "devDependencies": {
+    "typescript": "~7.1.2",
+    "vite": "^8.4.5",
+    "vite-plugin-pwa": "^2.0.0"
+  }
+}
